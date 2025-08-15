@@ -1,0 +1,103 @@
+
+
+.carousel-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.carousel-container {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    gap: 20px;
+    padding: 20px 10px;
+
+    scrollbar-width: none; 
+    -ms-overflow-style: none; 
+}
+.carousel-container::-webkit-scrollbar {
+    display: none; 
+}
+
+.carousel-slide {
+    flex: 0 0 100%;
+    scroll-snap-align: center;
+    display: flex;
+    justify-content: center;
+}
+
+
+.card {
+    align-items: center;   
+    display: flex;
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+    padding: 26px;
+    gap: 26px;
+    max-width: 860px;
+    min-height: 400px;
+    width: 90%;
+}
+
+.card-text {
+    flex: 1;
+}
+.card-text h2 {
+    font-size: 1.8rem;
+    color: #005f73;
+    margin-bottom: 10px;
+}
+.card-text h3 {
+    font-size: 1.2rem;
+    color: #007274;
+    margin-bottom: 8px;
+}
+.card-text p, 
+.card-text ul {
+    font-size: 1rem;
+    line-height: 1.6;
+}
+.card-text ul {
+    padding-left: 20px;
+}
+
+.card-image {
+    flex: 0 0 250px;
+    width: 250px;
+    height: 200px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+/* Flechas */
+.nav-button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255,255,255,0.9);
+    color: #0a9396;
+    border: none;
+    font-size: 1.8rem;
+    padding: 10px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+    transition: transform .2s ease, background .2s ease, color .2s ease;
+    z-index: 2;
+}
+.nav-button:hover {
+    background: #423ed0;
+    color: #fff;
+    transform: translateY(-50%) scale(1.05);
+}
+.nav-button.left  { left: 10px; }
+.nav-button.right { right: 10px; }
+.nav-button:disabled {
+    opacity: .4;
+    cursor: not-allowed;
+    transform: translateY(-50%) scale(1);
+}
